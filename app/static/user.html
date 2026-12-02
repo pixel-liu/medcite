@@ -1,5 +1,6 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#122e3d"><title>医疗科普问答 · MedCite</title><link rel="icon" href="/static/favicon.svg"><link rel="stylesheet" href="/static/styles.css"><link rel="stylesheet" href="/static/accounts.css"><link rel="stylesheet" href="/static/p1.css"><link rel="stylesheet" href="/static/evidence.css"><script src="/static/auth.js" defer></script><script src="/static/evidence.js" defer></script><script src="/static/p1.js" defer></script><script src="/static/app.js" defer></script></head>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#122e3d"><title>医疗科普问答 · MedCite</title><link rel="icon" href="/static/favicon.svg"><link rel="stylesheet" href="/static/styles.css"><link rel="stylesheet" href="/static/accounts.css"><link rel="stylesheet" href="/static/p1.css"><link rel="stylesheet" href="/static/evidence.css">
+  <link rel="stylesheet" href="/static/interface.css"><script src="/static/auth.js" defer></script><script src="/static/evidence.js" defer></script><script src="/static/p1.js" defer></script><script src="/static/app.js" defer></script></head>
 <body class="user-surface" data-surface="user">
   <svg class="svg-definitions" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
     <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
@@ -27,8 +28,22 @@
     <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7V5a2 2 0 0 1 2-2h5l2 3h7a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></symbol>
   </svg>
 <a class="skip-link" href="#main-content">跳到问答内容</a>
-<header class="public-header"><a class="public-brand" href="/">MedCite<span>有据可查的医疗科普</span></a><div class="public-account"><span id="identity-name" class="identity-name"></span><a id="admin-link" class="text-link" href="/admin" hidden>管理端</a><a id="login-link" class="btn primary small" href="/login">登录 / 注册</a><button id="logout-button" class="btn secondary small" type="button" hidden>退出登录</button></div></header>
-<div class="user-layout"><aside class="history-sidebar" aria-label="个人问答历史"><button id="new-chat" class="btn secondary" type="button">开始新问答</button><a class="user-feedback-nav" href="#feedback" data-route="feedback">我的反馈</a><h2>我的历史会话</h2><p id="history-empty" class="history-empty">登录后查看自己的问答记录。</p><p id="history-error" class="inline-error" role="alert" hidden></p><div id="history-list" class="history-list"></div></aside><main id="main-content" class="user-main" tabindex="-1"><p id="user-login-note" class="user-login-note">登录后即可提问并保存记录。<a href="/login">登录或创建账号</a></p>
+<header class="public-header"><a class="public-brand" href="/"><svg class="icon public-brand-mark" aria-hidden="true"><use href="#i-book"/></svg>MedCite<span>有据可查的医疗科普</span></a><div class="public-account"><span id="identity-name" class="identity-name"></span><a id="admin-link" class="text-link" href="/admin" hidden>管理端</a><a id="login-link" class="btn primary small" href="/login">登录 / 注册</a><button id="logout-button" class="btn secondary small" type="button" hidden>退出登录</button></div></header>
+<div class="user-layout">
+  <aside class="history-sidebar" aria-label="个人问答历史">
+    <div class="history-actions">
+      <button id="new-chat" class="btn primary" type="button"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg>开始新问答</button>
+      <a class="user-feedback-nav" href="#feedback" data-route="feedback"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>我的反馈</a>
+      <button id="history-toggle" class="history-toggle" type="button" aria-expanded="false" aria-controls="history-content">历史记录<svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+    </div>
+    <div id="history-content" hidden>
+      <h2>我的历史会话</h2>
+      <p id="history-empty" class="history-empty">登录后查看自己的问答记录。</p>
+      <p id="history-error" class="inline-error" role="alert" hidden></p>
+      <div id="history-list" class="history-list"></div>
+    </div>
+  </aside>
+  <main id="main-content" class="user-main" tabindex="-1"><p id="user-login-note" class="user-login-note">登录后即可提问并保存记录。<a href="/login">登录或创建账号</a></p>
       <section id="page-chat" data-page="chat" class="page chat-page">
         <div class="page-heading"><div><h1>医疗科普问答</h1><p>从健康问题出发，阅读有来源的解释。</p></div></div>
         <div class="chat-layout"><section class="panel conversation-panel" aria-label="问答对话"><div class="conversation-toolbar"><span class="assistant-label"><span class="assistant-indicator"></span>MedCite资料助手</span><span id="chat-scope-caption" class="subtle-label">使用当前可用资料</span></div>
