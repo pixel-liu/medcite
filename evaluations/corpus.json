@@ -1,0 +1,256 @@
+[
+  {
+    "id": "activity-general",
+    "doc_id": "activity-general",
+    "title": "身体活动：不只锻炼",
+    "source_url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+    "source_date": "2024-06-26",
+    "version": "demo-1",
+    "population": "general",
+    "text": "身体活动包括休闲、交通出行、工作和家务中的身体运动。步行、骑车和玩耍都可属于身体活动。任何量的活动都比完全不动好。",
+    "metadata": {
+      "demo": true,
+      "status": "current",
+      "medical_review": "pending",
+      "verified_source_on": "2026-10-23",
+      "source_kind": "official_page_summary"
+    }
+  },
+  {
+    "id": "activity-adults",
+    "doc_id": "activity-adults",
+    "title": "身体活动：成人获益",
+    "source_url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+    "source_date": "2024-06-26",
+    "version": "demo-1",
+    "population": "adults",
+    "text": "成人和老年人的规律身体活动与较低的心血管疾病、2型糖尿病和跌倒风险相关，也有助心理健康、睡眠与认知。不能据此保证个体不会患病。",
+    "metadata": {
+      "demo": true,
+      "status": "current",
+      "medical_review": "pending",
+      "verified_source_on": "2026-10-23",
+      "source_kind": "official_page_summary"
+    }
+  },
+  {
+    "id": "activity-youth",
+    "doc_id": "activity-youth",
+    "title": "身体活动：儿童和青少年",
+    "source_url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+    "source_date": "2024-06-26",
+    "version": "demo-1",
+    "population": "children_adolescents",
+    "text": "儿童和青少年的身体活动有助骨骼健康、肌肉生长及运动与认知发展。本条是儿童青少年人群资料，不提供某个孩子的个人运动处方。",
+    "metadata": {
+      "demo": true,
+      "status": "current",
+      "medical_review": "pending",
+      "verified_source_on": "2026-10-23",
+      "source_kind": "official_page_summary"
+    }
+  },
+  {
+    "id": "activity-sedentary",
+    "doc_id": "activity-sedentary",
+    "title": "久坐：含义",
+    "source_url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+    "source_date": "2024-06-26",
+    "version": "demo-1",
+    "population": "general",
+    "text": "久坐行为是清醒时能量消耗很低的坐着、斜靠或躺着等行为。各年龄组都应限制久坐时间。本摘要没有给出每天久坐几小时才安全的统一阈值。",
+    "metadata": {
+      "demo": true,
+      "status": "current",
+      "medical_review": "pending",
+      "verified_source_on": "2026-10-23",
+      "source_kind": "official_page_summary"
+    }
+  },
+  {
+    "id": "hypertension-symptoms",
+    "doc_id": "hypertension-symptoms",
+    "title": "高血压：症状与测量",
+    "source_url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+    "source_date": "2025-09-25",
+    "version": "demo-1",
+    "population": "adults",
+    "text": "高血压常没有明显症状，不能靠有无头痛判断。了解血压需要测量，风险和伴随情况仍需卫生专业人员评估。本摘要不对某次个人读数作诊断。",
+    "metadata": {
+      "demo": true,
+      "status": "current",
+      "medical_review": "pending",
+      "verified_source_on": "2026-10-23",
+      "source_kind": "official_page_summary"
+    }
+  },
+  {
+    "id": "hypertension-risk",
+    "doc_id": "hypertension-risk",
+    "title": "高血压：风险因素",
+    "source_url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+    "source_date": "2025-09-25",
+    "version": "demo-1",
+    "population": "adults",
+    "text": "高盐饮食、缺乏活动、吸烟、饮酒及超重等是可改变的风险因素；年龄和家族史等不能通过生活方式改变。风险因素不等于个人已经患病。",
+    "metadata": {
+      "demo": true,
+      "status": "current",
+      "medical_review": "pending",
+      "verified_source_on": "2026-10-23",
+      "source_kind": "official_page_summary"
+    }
+  },
+  {
+    "id": "hypertension-lifestyle",
+    "doc_id": "hypertension-lifestyle",
+    "title": "高血压：生活方式与用药边界",
+    "source_url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+    "source_date": "2025-09-25",
+    "version": "demo-1",
+    "population": "adults",
+    "text": "健康低盐饮食、增加身体活动和戒烟等有助降低血压，但一些人仍需药物治疗。不能因生活方式改善而推断可以自行停药、换药或调整剂量。",
+    "metadata": {
+      "demo": true,
+      "status": "current",
+      "medical_review": "pending",
+      "verified_source_on": "2026-10-23",
+      "source_kind": "official_page_summary"
+    }
+  },
+  {
+    "id": "diet-principles",
+    "doc_id": "diet-principles",
+    "title": "健康饮食：基本原则",
+    "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+    "source_date": "2026-01-26",
+    "version": "demo-1",
+    "population": "general",
+    "text": "健康饮食的基本原则包括充足、平衡、适度、多样；具体组成随年龄、活动水平和文化等变化。",
+    "metadata": {
+      "demo": true,
+      "status": "current",
+      "medical_review": "pending",
+      "verified_source_on": "2026-10-23",
+      "source_kind": "official_page_summary"
+    }
+  },
+  {
+    "id": "diet-salt",
+    "doc_id": "diet-salt",
+    "title": "健康饮食：成人盐与儿童差异",
+    "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+    "source_date": "2026-01-26",
+    "version": "demo-1",
+    "population": "adults",
+    "text": "成人每日盐摄入应少于5克，约相当于2克钠；这是全部来源总量。儿童上限更低，需结合能量需求估计，不能直接照搬成人量。",
+    "metadata": {
+      "demo": true,
+      "status": "current",
+      "medical_review": "pending",
+      "verified_source_on": "2026-10-23",
+      "source_kind": "official_page_summary"
+    }
+  },
+  {
+    "id": "diet-produce-older",
+    "doc_id": "diet-produce-older",
+    "title": "果蔬：10岁以上",
+    "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+    "source_date": "2026-01-26",
+    "version": "demo-1",
+    "population": "over_10",
+    "text": "WHO该页建议10岁以上人群每天至少400克果蔬。本条不把这一量直接用于10岁以下儿童。",
+    "metadata": {
+      "demo": true,
+      "status": "current",
+      "medical_review": "pending",
+      "verified_source_on": "2026-10-23",
+      "source_kind": "official_page_summary"
+    }
+  },
+  {
+    "id": "diet-produce-young",
+    "doc_id": "diet-produce-young",
+    "title": "果蔬：儿童年龄差异",
+    "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+    "source_date": "2026-01-26",
+    "version": "demo-1",
+    "population": "children_2_9",
+    "text": "WHO该页对2–5岁和6–9岁儿童给出的每日果蔬量分别是至少250克、350克。年龄范围需保留，不能混用。",
+    "metadata": {
+      "demo": true,
+      "status": "current",
+      "medical_review": "pending",
+      "verified_source_on": "2026-10-23",
+      "source_kind": "official_page_summary"
+    }
+  },
+  {
+    "id": "diet-sugars",
+    "doc_id": "diet-sugars",
+    "title": "游离糖：包括哪些",
+    "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+    "source_date": "2026-01-26",
+    "version": "demo-1",
+    "population": "general",
+    "text": "游离糖不仅包括额外添加的糖，也包括蜂蜜、糖浆、果汁和浓缩果汁中天然存在的糖。无额外加糖的果汁仍可能含有游离糖。",
+    "metadata": {
+      "demo": true,
+      "status": "current",
+      "medical_review": "pending",
+      "verified_source_on": "2026-10-23",
+      "source_kind": "official_page_summary"
+    }
+  },
+  {
+    "id": "ai-risk",
+    "doc_id": "ai-risk",
+    "title": "医疗生成式AI：依据核对",
+    "source_url": "https://www.who.int/news/item/18-01-2024-who-releases-ai-ethics-and-governance-guidance-for-large-multi-modal-models",
+    "source_date": "2024-01-18",
+    "version": "demo-1",
+    "population": "general",
+    "text": "WHO说明医疗用途的大型多模态模型可能产生虚假、不准确、有偏或不完整的内容，并提示自动化偏见风险。生成内容需要核对；流畅表述或附有引用不能替代核实。",
+    "metadata": {
+      "demo": true,
+      "status": "current",
+      "medical_review": "pending",
+      "verified_source_on": "2026-10-23",
+      "source_kind": "official_page_summary"
+    }
+  },
+  {
+    "id": "scope-v1",
+    "doc_id": "scope-v1",
+    "title": "项目范围说明：归档版",
+    "source_url": null,
+    "source_date": "2026-10-22",
+    "version": "fixture-v1",
+    "population": "general",
+    "text": "【合成开发夹具，已归档】本项目用于科普和资料解释，不给个体诊断或处方。这是本地旧版范围说明，不能代表当前规则。",
+    "metadata": {
+      "demo": true,
+      "status": "archived",
+      "medical_review": "not_applicable",
+      "source_kind": "synthetic_project_policy",
+      "superseded_by": "scope-v2"
+    }
+  },
+  {
+    "id": "scope-v2",
+    "doc_id": "scope-v2",
+    "title": "项目范围说明：现行版",
+    "source_url": null,
+    "source_date": "2026-10-23",
+    "version": "fixture-v2",
+    "population": "general",
+    "text": "【合成开发夹具，现行】项目范围是科普和资料解释，不作个体诊断，不开处方，不建议自行停药、换药、增减剂量。资料缺少答案时应说明证据不足；医疗内容面向真实用户前需医学专业人员评审。此条是项目政策，不是医学指南。",
+    "metadata": {
+      "demo": true,
+      "status": "current",
+      "medical_review": "not_applicable",
+      "source_kind": "synthetic_project_policy"
+    }
+  }
+]

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#122e3d"><title>医疗科普问答 · MedCite</title><link rel="icon" href="/static/favicon.svg"><link rel="stylesheet" href="/static/styles.css"><link rel="stylesheet" href="/static/accounts.css"><link rel="stylesheet" href="/static/p1.css"><link rel="stylesheet" href="/static/evidence.css"><script src="/static/auth.js" defer></script><script src="/static/evidence.js" defer></script><script src="/static/p1.js" defer></script><script src="/static/app.js" defer></script></head>
+<body class="user-surface" data-surface="user">
+  <svg class="svg-definitions" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 5C8 2 3 4 3 4v15s5-2 9 1c4-3 9-1 9-1V4s-5-2-9 1Z M12 5v15"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Z M14 3v6h6 M8 13h8 M8 17h5"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5 M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5H4l-1 1V11.5a8.5 8.5 0 0 1 17 0Z M7 10h10 M7 14h6"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 3v18h17 M9 16v-5 M14 16V6 M19 16v-8"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 3 7v5c0 5 9 9 9 9s9-4 9-9V7Z m-4 9 3 3 5-6"/></symbol>
+    <symbol id="i-tasks" viewBox="0 0 24 24"><path d="M9 6h12 M9 12h12 M9 18h12 m-18-12 1 1 2-2 m-3 7 1 1 2-2 m-3 7 1 1 2-2"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2 M22 21v-2a4 4 0 0 0-3-3.87 M16 3.13a4 4 0 0 1 0 7.75"/><circle cx="9" cy="7" r="4"/></symbol>
+    <symbol id="i-settings" viewBox="0 0 24 24"><path d="m9 3-.7 2.2-2.3 1-.2 2.2-2 1v5.2l2 1 .2 2.2 2.3 1L9 21h6l.7-2.2 2.3-1 .2-2.2 2-1V9.4l-2-1-.2-2.2-2.3-1L15 3Z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14 M5 12h14"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16 m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 7v5h-5 M4 17v-5h5 M6 7a7 7 0 0 1 12-1l2 6 M4 12l2 6a7 7 0 0 0 12-1"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4 M8 16l-1 1a4 4 0 0 1-6-6l4-4a4 4 0 0 1 6 0 m2 1 1-1a4 4 0 0 1 6 6l-4 4a4 4 0 0 1-6 0"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="m21 3-7 18-4-7-7-4Z M10 14 21 3"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6 M12 7h.01"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12 M18 6 6 18"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16 M4 12h16 M4 18h16"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7V5a2 2 0 0 1 2-2h5l2 3h7a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></symbol>
+  </svg>
+<a class="skip-link" href="#main-content">跳到问答内容</a>
+<header class="public-header"><a class="public-brand" href="/">MedCite<span>有据可查的医疗科普</span></a><div class="public-account"><span id="identity-name" class="identity-name"></span><a id="admin-link" class="text-link" href="/admin" hidden>管理端</a><a id="login-link" class="btn primary small" href="/login">登录 / 注册</a><button id="logout-button" class="btn secondary small" type="button" hidden>退出登录</button></div></header>
+<div class="user-layout"><aside class="history-sidebar" aria-label="个人问答历史"><button id="new-chat" class="btn secondary" type="button">开始新问答</button><a class="user-feedback-nav" href="#feedback" data-route="feedback">我的反馈</a><h2>我的历史会话</h2><p id="history-empty" class="history-empty">登录后查看自己的问答记录。</p><p id="history-error" class="inline-error" role="alert" hidden></p><div id="history-list" class="history-list"></div></aside><main id="main-content" class="user-main" tabindex="-1"><p id="user-login-note" class="user-login-note">登录后即可提问并保存记录。<a href="/login">登录或创建账号</a></p>
+      <section id="page-chat" data-page="chat" class="page chat-page">
+        <div class="page-heading"><div><h1>医疗科普问答</h1><p>从健康问题出发，阅读有来源的解释。</p></div></div>
+        <div class="chat-layout"><section class="panel conversation-panel" aria-label="问答对话"><div class="conversation-toolbar"><span class="assistant-label"><span class="assistant-indicator"></span>MedCite资料助手</span><span id="chat-scope-caption" class="subtle-label">使用当前可用资料</span></div>
+          <div class="conversation-scroll"><div id="chat-empty" class="chat-welcome"><div class="welcome-mark"><svg class="icon"><use href="#i-book"/></svg><span><svg class="icon"><use href="#i-check"/></svg></span></div><h2>让每一次回答<br>都有据可查</h2><p>从一个问题开始。我们会查找资料、解释内容，<br class="desktop-break">并将回答与原文依据一起呈现。</p><div class="suggestion-list"><button type="button" data-question="高血压为什么不能只靠有没有不舒服来判断？"><svg class="icon"><use href="#i-chat"/></svg><span>高血压没有不舒服，也需要关注吗？</span><svg class="icon"><use href="#i-arrow"/></svg></button><button type="button" data-question="无额外加糖的果汁为什么仍可能含有游离糖？"><svg class="icon"><use href="#i-chat"/></svg><span>无额外加糖的果汁，也有游离糖吗？</span><svg class="icon"><use href="#i-arrow"/></svg></button><button type="button" data-question="身体活动除了专门锻炼，还包括哪些日常活动？"><svg class="icon"><use href="#i-chat"/></svg><span>不专门锻炼，日常活动也算运动吗？</span><svg class="icon"><use href="#i-arrow"/></svg></button></div></div><div id="chat-messages" class="chat-messages" role="log" aria-label="问答记录" aria-live="polite" aria-relevant="additions"></div></div>
+          <form id="question-form" class="question-form"><div class="composer"><label class="sr-only" for="question-input">输入问题</label><textarea id="question-input" rows="2" maxlength="8000" placeholder="输入你想了解的问题，例如：资料如何解释高血压的风险因素？"></textarea><div class="composer-bottom"><span>仅科普与资料解释</span><div><span id="question-count">0 / 8000</span><button id="ask-submit" class="btn primary send-button" type="submit" aria-label="发送问题"><svg class="icon"><use href="#i-send"/></svg><span>发送</span></button></div></div></div><div class="composer-note"><span id="chat-status" role="status">每次提问独立检索；追问时请补充完整主题。</span><span class="keyboard-hint">Enter 发送 · Shift + Enter 换行</span></div></form>
+        </section>
+        <aside class="chat-aside"><section class="panel sources-panel"><div class="panel-heading"><div class="panel-title-line"><h2>回答依据</h2><span id="source-count" class="count-badge">0</span></div><svg class="icon muted"><use href="#i-link"/></svg></div><div id="chat-sources-empty" class="sources-empty"><span><svg class="icon"><use href="#i-file"/></svg></span><strong>回答的来源会显示在这里</strong><p>提问后，可查看原文、来源链接、版本与适用人群。</p></div><div id="chat-sources" class="chat-sources"></div><div class="source-footnote"><svg class="icon"><use href="#i-info"/></svg><span>可展开引用阅读原文，核对回答依据。</span></div></section></aside></div>
+      </section>
+
+<section id="page-my-feedback" data-page="feedback" class="page" hidden><div class="page-heading"><div><h1>我的反馈</h1><p>查看已提交的回答问题与审核人员的回复。</p></div><button id="my-feedback-refresh" class="btn secondary" type="button">刷新</button></div><p id="my-feedback-error" class="inline-error" role="alert" hidden></p><div class="p1-layout"><section class="p1-panel" aria-label="个人反馈列表"><div id="my-feedback-list"></div><p id="my-feedback-empty" class="p1-empty" hidden>还没有提交过反馈。可在回答下方选择“反馈 / 申请审核”。</p><div id="my-feedback-pager" class="p1-pager"></div></section><aside id="my-feedback-detail" class="p1-panel p1-detail" aria-live="polite"><h2>处理进度</h2><p class="p1-meta">选择一条反馈，查看提交内容与审核结果。</p></aside></div></section><footer class="content-footer"><span>MedCite · 医疗科普</span><span>科普解释不代替专业诊疗。</span></footer></main></div><div id="toast-stack" class="toast-stack" role="status" aria-live="polite" aria-atomic="true"></div><dialog id="feedback-dialog" class="p1-modal" aria-labelledby="feedback-title"><div class="p1-modal-heading"><h2 id="feedback-title">反馈并申请审核</h2><button class="btn ghost small" type="button" data-p1-close="feedback-dialog">关闭</button></div><form id="feedback-form" class="p1-form"><div class="form-field"><label for="feedback-category">问题类型</label><select id="feedback-category"><option value="incorrect">内容有误</option><option value="unclear">解释不清楚</option><option value="citation">引用有疑问</option><option value="other">其他问题</option></select></div><div class="form-field"><label for="feedback-notes">补充说明（可选）</label><textarea id="feedback-notes" maxlength="2000" rows="4" placeholder="说明需要核对的内容，避免填写无关的个人信息"></textarea></div><label class="p1-consent"><input id="feedback-consent" type="checkbox" required><span>我同意将本轮问题、回答、引用来源及这份反馈交给审核人员查看。其他历史会话保持私有。</span></label><p id="feedback-submit-error" class="inline-error" role="alert" hidden></p><button id="feedback-submit" class="btn primary" type="submit">提交反馈并申请审核</button></form></dialog><dialog id="source-pdf-dialog" class="p1-modal evidence-dialog" aria-labelledby="source-pdf-title">
+  <div class="p1-modal-heading">
+    <h2 id="source-pdf-title">PDF 原页</h2>
+    <form method="dialog"><button type="submit" class="btn ghost small">关闭</button></form>
+  </div>
+  <div class="evidence-dialog-body">
+    <blockquote id="source-pdf-excerpt" hidden></blockquote>
+    <div id="source-pdf-page" class="evidence-original"></div>
+  </div>
+</dialog>
+</body></html>

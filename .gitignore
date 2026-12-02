@@ -1,0 +1,15 @@
+.venv/
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.runtime/
+*.egg-info/
+build/
+dist/
+data/
+evaluations/results/*
+!evaluations/results/retrieval-comparison-20261201-224654/
+evaluations/results/retrieval-comparison-20261201-224654/*
+!evaluations/results/retrieval-comparison-20261201-224654/report.json
+!evaluations/results/retrieval-comparison-20261201-224654/human_review.csv

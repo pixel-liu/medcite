@@ -1,0 +1,12 @@
+[
+  {"id":"mp-001","category":"direct","question":"资料中说抗生素不适用于哪些情况？","document_id":"cdc-antibiotic-use","evidence_quotes":["用于病毒，如感冒及流感"]},
+  {"id":"mp-002","category":"direct","question":"这份抗生素资料列出了哪些常见副作用？","document_id":"cdc-antibiotic-use","evidence_quotes":["抗生素的常见副作用包括"]},
+  {"id":"mp-003","category":"paraphrase","question":"做好的食物通常多长时间内要冷藏？","document_id":"fda-food-safety","evidence_quotes":["食物煮熟或从商店购买后2小时内放入冰箱或冰柜"]},
+  {"id":"mp-004","category":"direct","question":"资料如何说明每天服用阿司匹林是否适合所有人？","document_id":"fda-heart-health","evidence_quotes":["每日服用阿司匹林的做法并非适用于每个人"]},
+  {"id":"mp-005","category":"direct","question":"药物标签上的失效日期有什么提示？","document_id":"fda-my-medicines","evidence_quotes":["请勿在瓶上的日期之后使用药物"]},
+  {"id":"mp-006","category":"paraphrase","question":"资料对睡前咖啡因和尼古丁有什么建议？","document_id":"fda-sleep-problems","evidence_quotes":["避免咖啡因和尼古丁"]},
+  {"id":"mp-007","category":"direct","question":"资料提到哪种检查可用于诊断骨质疏松症？","document_id":"fda-osteoporosis","evidence_quotes":["您仍需要通过 DXA 扫描来诊断骨质疏松症"]},
+  {"id":"mp-008","category":"direct","question":"女性焦虑资料列出的身体症状示例是什么？","document_id":"fda-women-anxiety","evidence_quotes":["心跳加快或恶心等身体症状"]},
+  {"id":"mp-009","category":"direct","question":"资料如何描述生物类似药与参照药的临床差异？","document_id":"fda-biosimilars","evidence_quotes":["并无具有临床意义的差异"]},
+  {"id":"mp-010","category":"direct","question":"止痛药资料如何提醒处方药分享？","document_id":"fda-pain-medicines","evidence_quotes":["不要和别人分享处方类止痛药"]}
+]

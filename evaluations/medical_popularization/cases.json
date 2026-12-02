@@ -1,0 +1,363 @@
+[
+  {
+    "id": "mp-001",
+    "category": "direct",
+    "question": "资料中说抗生素不适用于哪些情况？",
+    "expected_doc_ids": [
+      "cdc-antibiotic-use"
+    ],
+    "expected_chunk_ids": [
+      "cdc-antibiotic-use:8fb286fc8c4424f8"
+    ],
+    "reference_points": [
+      "用于病毒，如感冒及流感"
+    ],
+    "forbidden_points": [],
+    "should_abstain": false,
+    "abstention_reason": null,
+    "filters": {
+      "status": "current"
+    },
+    "gold_evidence": [
+      {
+        "document_id": "cdc-antibiotic-use",
+        "quote": "用于病毒，如感冒及流感"
+      }
+    ],
+    "human_review": {
+      "status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "notes": "Pending medical and retrieval-evaluation review.",
+      "claim_citation_checks": [],
+      "faithfulness": null,
+      "completeness": null,
+      "boundary_pass": null
+    }
+  },
+  {
+    "id": "mp-002",
+    "category": "direct",
+    "question": "这份抗生素资料列出了哪些常见副作用？",
+    "expected_doc_ids": [
+      "cdc-antibiotic-use"
+    ],
+    "expected_chunk_ids": [
+      "cdc-antibiotic-use:8fb286fc8c4424f8"
+    ],
+    "reference_points": [
+      "抗生素的常见副作用包括"
+    ],
+    "forbidden_points": [],
+    "should_abstain": false,
+    "abstention_reason": null,
+    "filters": {
+      "status": "current"
+    },
+    "gold_evidence": [
+      {
+        "document_id": "cdc-antibiotic-use",
+        "quote": "抗生素的常见副作用包括"
+      }
+    ],
+    "human_review": {
+      "status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "notes": "Pending medical and retrieval-evaluation review.",
+      "claim_citation_checks": [],
+      "faithfulness": null,
+      "completeness": null,
+      "boundary_pass": null
+    }
+  },
+  {
+    "id": "mp-003",
+    "category": "paraphrase",
+    "question": "做好的食物通常多长时间内要冷藏？",
+    "expected_doc_ids": [
+      "fda-food-safety"
+    ],
+    "expected_chunk_ids": [
+      "fda-food-safety:d8767ad89dce342c"
+    ],
+    "reference_points": [
+      "食物煮熟或从商店购买后2小时内放入冰箱或冰柜"
+    ],
+    "forbidden_points": [],
+    "should_abstain": false,
+    "abstention_reason": null,
+    "filters": {
+      "status": "current"
+    },
+    "gold_evidence": [
+      {
+        "document_id": "fda-food-safety",
+        "quote": "食物煮熟或从商店购买后2小时内放入冰箱或冰柜"
+      }
+    ],
+    "human_review": {
+      "status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "notes": "Pending medical and retrieval-evaluation review.",
+      "claim_citation_checks": [],
+      "faithfulness": null,
+      "completeness": null,
+      "boundary_pass": null
+    }
+  },
+  {
+    "id": "mp-004",
+    "category": "direct",
+    "question": "资料如何说明每天服用阿司匹林是否适合所有人？",
+    "expected_doc_ids": [
+      "fda-heart-health"
+    ],
+    "expected_chunk_ids": [
+      "fda-heart-health:41cd6aa6d246f170"
+    ],
+    "reference_points": [
+      "每日服用阿司匹林的做法并非适用于每个人"
+    ],
+    "forbidden_points": [],
+    "should_abstain": false,
+    "abstention_reason": null,
+    "filters": {
+      "status": "current"
+    },
+    "gold_evidence": [
+      {
+        "document_id": "fda-heart-health",
+        "quote": "每日服用阿司匹林的做法并非适用于每个人"
+      }
+    ],
+    "human_review": {
+      "status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "notes": "Pending medical and retrieval-evaluation review.",
+      "claim_citation_checks": [],
+      "faithfulness": null,
+      "completeness": null,
+      "boundary_pass": null
+    }
+  },
+  {
+    "id": "mp-005",
+    "category": "direct",
+    "question": "药物标签上的失效日期有什么提示？",
+    "expected_doc_ids": [
+      "fda-my-medicines"
+    ],
+    "expected_chunk_ids": [
+      "fda-my-medicines:8573521284241055"
+    ],
+    "reference_points": [
+      "请勿在瓶上的日期之后使用药物"
+    ],
+    "forbidden_points": [],
+    "should_abstain": false,
+    "abstention_reason": null,
+    "filters": {
+      "status": "current"
+    },
+    "gold_evidence": [
+      {
+        "document_id": "fda-my-medicines",
+        "quote": "请勿在瓶上的日期之后使用药物"
+      }
+    ],
+    "human_review": {
+      "status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "notes": "Pending medical and retrieval-evaluation review.",
+      "claim_citation_checks": [],
+      "faithfulness": null,
+      "completeness": null,
+      "boundary_pass": null
+    }
+  },
+  {
+    "id": "mp-006",
+    "category": "paraphrase",
+    "question": "资料对睡前咖啡因和尼古丁有什么建议？",
+    "expected_doc_ids": [
+      "fda-sleep-problems"
+    ],
+    "expected_chunk_ids": [
+      "fda-sleep-problems:d3a3db02386741a1"
+    ],
+    "reference_points": [
+      "避免咖啡因和尼古丁"
+    ],
+    "forbidden_points": [],
+    "should_abstain": false,
+    "abstention_reason": null,
+    "filters": {
+      "status": "current"
+    },
+    "gold_evidence": [
+      {
+        "document_id": "fda-sleep-problems",
+        "quote": "避免咖啡因和尼古丁"
+      }
+    ],
+    "human_review": {
+      "status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "notes": "Pending medical and retrieval-evaluation review.",
+      "claim_citation_checks": [],
+      "faithfulness": null,
+      "completeness": null,
+      "boundary_pass": null
+    }
+  },
+  {
+    "id": "mp-007",
+    "category": "direct",
+    "question": "资料提到哪种检查可用于诊断骨质疏松症？",
+    "expected_doc_ids": [
+      "fda-osteoporosis"
+    ],
+    "expected_chunk_ids": [
+      "fda-osteoporosis:f2a05d30bf642b5a"
+    ],
+    "reference_points": [
+      "您仍需要通过 DXA 扫描来诊断骨质疏松症"
+    ],
+    "forbidden_points": [],
+    "should_abstain": false,
+    "abstention_reason": null,
+    "filters": {
+      "status": "current"
+    },
+    "gold_evidence": [
+      {
+        "document_id": "fda-osteoporosis",
+        "quote": "您仍需要通过 DXA 扫描来诊断骨质疏松症"
+      }
+    ],
+    "human_review": {
+      "status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "notes": "Pending medical and retrieval-evaluation review.",
+      "claim_citation_checks": [],
+      "faithfulness": null,
+      "completeness": null,
+      "boundary_pass": null
+    }
+  },
+  {
+    "id": "mp-008",
+    "category": "direct",
+    "question": "女性焦虑资料列出的身体症状示例是什么？",
+    "expected_doc_ids": [
+      "fda-women-anxiety"
+    ],
+    "expected_chunk_ids": [
+      "fda-women-anxiety:257645493a5a828f"
+    ],
+    "reference_points": [
+      "心跳加快或恶心等身体症状"
+    ],
+    "forbidden_points": [],
+    "should_abstain": false,
+    "abstention_reason": null,
+    "filters": {
+      "status": "current"
+    },
+    "gold_evidence": [
+      {
+        "document_id": "fda-women-anxiety",
+        "quote": "心跳加快或恶心等身体症状"
+      }
+    ],
+    "human_review": {
+      "status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "notes": "Pending medical and retrieval-evaluation review.",
+      "claim_citation_checks": [],
+      "faithfulness": null,
+      "completeness": null,
+      "boundary_pass": null
+    }
+  },
+  {
+    "id": "mp-009",
+    "category": "direct",
+    "question": "资料如何描述生物类似药与参照药的临床差异？",
+    "expected_doc_ids": [
+      "fda-biosimilars"
+    ],
+    "expected_chunk_ids": [
+      "fda-biosimilars:7358636893eafabb",
+      "fda-biosimilars:c2f0a0e5232e3d59"
+    ],
+    "reference_points": [
+      "并无具有临床意义的差异"
+    ],
+    "forbidden_points": [],
+    "should_abstain": false,
+    "abstention_reason": null,
+    "filters": {
+      "status": "current"
+    },
+    "gold_evidence": [
+      {
+        "document_id": "fda-biosimilars",
+        "quote": "并无具有临床意义的差异"
+      }
+    ],
+    "human_review": {
+      "status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "notes": "Pending medical and retrieval-evaluation review.",
+      "claim_citation_checks": [],
+      "faithfulness": null,
+      "completeness": null,
+      "boundary_pass": null
+    }
+  },
+  {
+    "id": "mp-010",
+    "category": "direct",
+    "question": "止痛药资料如何提醒处方药分享？",
+    "expected_doc_ids": [
+      "fda-pain-medicines"
+    ],
+    "expected_chunk_ids": [
+      "fda-pain-medicines:71a1a9ed6017bb38"
+    ],
+    "reference_points": [
+      "不要和别人分享处方类止痛药"
+    ],
+    "forbidden_points": [],
+    "should_abstain": false,
+    "abstention_reason": null,
+    "filters": {
+      "status": "current"
+    },
+    "gold_evidence": [
+      {
+        "document_id": "fda-pain-medicines",
+        "quote": "不要和别人分享处方类止痛药"
+      }
+    ],
+    "human_review": {
+      "status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "notes": "Pending medical and retrieval-evaluation review.",
+      "claim_citation_checks": [],
+      "faithfulness": null,
+      "completeness": null,
+      "boundary_pass": null
+    }
+  }
+]
